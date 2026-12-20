@@ -35,7 +35,7 @@ public:
           return total;
      }
 };
-//follow SRP->having sepearte class for each method
+//follow SRP->having seperate class for each method
 class ShopingCartPrinter{
      private:
           ShoppingCart*cart;

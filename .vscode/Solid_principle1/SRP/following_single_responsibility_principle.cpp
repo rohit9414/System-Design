@@ -51,7 +51,7 @@ class ShopingCartPrinter{
           cout<<cart->calculateTotal()<<endl;
          }
 };
-//follow SRP->having sepearte class for each method
+//follow SRP->having seperate class for each method
 class ShopingCartStorage{
      private:
           ShoppingCart*cart;
@@ -71,7 +71,7 @@ int main(){
      cart->addProduct(new Product("Mouse",50));
 
      ShopingCartPrinter *Printer= new ShopingCartPrinter(cart);
-     ShopingCartStorage*db=new ShopingCartStorage(cart);
+     ShopingCartStorage *db=new ShopingCartStorage(cart);
 
      Printer->printInvoice();
      db->printStorage();
