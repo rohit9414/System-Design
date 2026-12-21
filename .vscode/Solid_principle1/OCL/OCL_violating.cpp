@@ -13,7 +13,7 @@ public:
           this->price=price;
      }
 };
-//follow SRP->having sepearte class for each method
+//follow SRP->having seperate class for each method
 class ShoppingCart{
     private:
      vector<Product*> products;
@@ -26,7 +26,7 @@ public:
      const vector<Product*>& getProducts(){
           return products;
      }
-     //Violating Single responsibility principle.
+     
      double calculateTotal(){
           double total=0;
           for(auto p : products){
@@ -51,7 +51,8 @@ class ShopingCartPrinter{
           cout<<cart->calculateTotal()<<endl;
          }
 };
-//follow SRP->having sepearte class for each method
+
+// violating open close principle : A class can be extended but can not be bring modification it but soppose we want to save our data to any other place using any other concept . then our existing class ShopingCartStorage has to be modify this is where our open close princplie violated. tp solve this problem we are using concpet of inheritace ,abstraction and polymorphism.
 class ShopingCartStorage{
      private:
           ShoppingCart*cart;

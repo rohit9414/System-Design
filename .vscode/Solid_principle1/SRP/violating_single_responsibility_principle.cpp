@@ -58,3 +58,4 @@ int main()
 
      return 0;
 }
+//Violating Single responsibility principle means : A class having only on responsibility which can do only ony task but here we are calculating Total price ,prntInvoice and saving data to database so it violating the single responsibility principle .so get ride of this problem we have to create seperate class for each of the responsibilty.

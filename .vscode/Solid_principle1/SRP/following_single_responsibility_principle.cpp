@@ -13,7 +13,7 @@ public:
           this->price=price;
      }
 };
-//follow SRP->having sepearte class for each method
+//follow SRP->having seperate class for each method
 class ShoppingCart{
     private:
      vector<Product*> products;
@@ -26,7 +26,7 @@ public:
      const vector<Product*>& getProducts(){
           return products;
      }
-     //Violating Single responsibility principle.
+     //follow SRP->having seperate class for each method//Violating Single responsibility principle.
      double calculateTotal(){
           double total=0;
           for(auto p : products){
@@ -35,7 +35,7 @@ public:
           return total;
      }
 };
-//follow SRP->having sepearte class for each method
+//follow SRP->having seperate class for each method responsibility.
 class ShopingCartPrinter{
      private:
           ShoppingCart*cart;

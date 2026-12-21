@@ -35,7 +35,7 @@ public:
           return total;
      }
 };
-//follow SRP->having sepearte class for each method
+//follow SRP->having Seperate class for each method
 class ShopingCartPrinter{
      private:
           ShoppingCart*cart;
@@ -51,28 +51,30 @@ class ShopingCartPrinter{
           cout<<"Total : "<<cart->calculateTotal()<<endl;
          }
 };
-// follow OCP  ,Abstract class
+// follow OCP  , this is Abstract class
 class persistance{
      private:
           ShoppingCart*cart;
      public:
           virtual void save(ShoppingCart*cart)=0;//pure virtual function.
 };
-//inheritaded class
+
+//inheritaded class, using polymorphism by implamenting same method 'save' .
 class SQLPersistance:public persistance{
      public:
           virtual void save(ShoppingCart*cart)override{
                cout<<"saving shoping cart to SQL.. "<<endl;
           }
 };
-//inheritaded class
+
+// inheritaded class, using polymorphism by implamenting same method 'save' .
 class MongoPersistance:public persistance{
      public:
           virtual void save(ShoppingCart*cart)override{
           cout<<"saving shoping cart to Mongo..."<<endl;
      }
 };
-//inheritaded class
+// inheritaded class, using polymorphism by implamenting same method 'save' .
 class FilePersistance : public persistance{
      public:
           virtual void save(ShoppingCart*cart)override{
